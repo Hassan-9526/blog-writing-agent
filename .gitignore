@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+myenv/
+
+# Local drafts / generated output
+bwa-local-draft.json
+blog.md
+blog.zip
+images/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
